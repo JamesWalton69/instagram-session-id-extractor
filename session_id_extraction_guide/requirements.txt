@@ -1,0 +1,4 @@
+# Instagram Session ID Extractor Requirements
+
+# No external dependencies needed for basic functionality
+# All tools are part of Python standard library
